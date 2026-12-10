@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/opsd-io/modules-digitalocean/compare/v0.2.0...v0.3.0) (2026-12-10)
+
+
+### Features
+
+* **release:** add App checks to module qualification ([#26](https://github.com/opsd-io/modules-digitalocean/issues/26)) ([5568350](https://github.com/opsd-io/modules-digitalocean/commit/556835080492683a45745c6d145231ba1a161eb1))
+
 ## [0.2.0](https://github.com/opsd-io/modules-digitalocean/compare/v0.1.0...v0.2.0) (2026-10-02)
 
 
