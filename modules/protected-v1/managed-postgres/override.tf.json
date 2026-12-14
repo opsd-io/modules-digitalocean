@@ -1,0 +1,11 @@
+{
+  "resource": {
+    "digitalocean_database_db": {
+      "app": {
+        "lifecycle": {
+          "prevent_destroy": true
+        }
+      }
+    }
+  }
+}

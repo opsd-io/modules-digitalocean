@@ -1,0 +1,11 @@
+{
+  "resource": {
+    "digitalocean_kubernetes_cluster": {
+      "this": {
+        "lifecycle": {
+          "prevent_destroy": true
+        }
+      }
+    }
+  }
+}

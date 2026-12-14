@@ -1,0 +1,1 @@
+../../kubernetes/outputs.tf

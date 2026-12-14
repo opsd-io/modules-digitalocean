@@ -1,0 +1,1 @@
+../../managed-postgres/outputs.tf

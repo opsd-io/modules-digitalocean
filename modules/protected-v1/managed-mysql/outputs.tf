@@ -1,0 +1,1 @@
+../../managed-mysql/outputs.tf
