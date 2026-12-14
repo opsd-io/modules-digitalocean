@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.0](https://github.com/opsd-io/modules-digitalocean/compare/v0.2.0...v0.3.0) (2026-12-14)
+
+
+### Features
+
+* **release:** add App checks to module qualification ([#26](https://github.com/opsd-io/modules-digitalocean/issues/26)) ([5568350](https://github.com/opsd-io/modules-digitalocean/commit/556835080492683a45745c6d145231ba1a161eb1))
+
+
+### Bug Fixes
+
+* **ci:** restore release qualification exemptions for ordinary PRs ([#30](https://github.com/opsd-io/modules-digitalocean/issues/30)) ([07bc43e](https://github.com/opsd-io/modules-digitalocean/commit/07bc43ea22c8128595f53096cba81fdaa4fdc0c0))
+* **modules:** enforce destroy protection for DOKS and managed databases ([#29](https://github.com/opsd-io/modules-digitalocean/issues/29)) ([3341a69](https://github.com/opsd-io/modules-digitalocean/commit/3341a69d647a24f224674564d942adaafa078677))
+
 ## [0.2.0](https://github.com/opsd-io/modules-digitalocean/compare/v0.1.0...v0.2.0) (2026-10-02)
 
 
