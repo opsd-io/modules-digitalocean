@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/opsd-io/modules-digitalocean/compare/v0.3.0...v0.3.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **modules:** restrict DOKS edits to rendered resources ([#31](https://github.com/opsd-io/modules-digitalocean/issues/31)) ([7cfde1a](https://github.com/opsd-io/modules-digitalocean/commit/7cfde1a9f6952dd93f8b0e2b7d67e8018c4f1ab9))
+
 ## [0.3.0](https://github.com/opsd-io/modules-digitalocean/compare/v0.2.0...v0.3.0) (2026-12-14)
 
 
