@@ -34,13 +34,9 @@ variants:
           allowed_profiles:
             - s-2vcpu-4gb
         nodes:
-          add: true
-          remove: true
-          max_count: 10
-          allowed_types:
-            - vm
-          allowed_roles:
-            - bastion
+          add: false
+          remove: false
+          max_count: 0
         databases:
           add: true
           remove: true
@@ -55,17 +51,17 @@ variants:
           allowed_engines:
             - valkey
         load_balancers:
-          add: true
-          remove: true
-          max_count: 5
+          add: false
+          remove: false
+          max_count: 0
         object_storage:
-          add: true
-          remove: true
-          max_count: 5
+          add: false
+          remove: false
+          max_count: 0
         cdn_endpoints:
-          add: true
-          remove: true
-          max_count: 5
+          add: false
+          remove: false
+          max_count: 0
     manifest:
       defaults:
         network: shared
