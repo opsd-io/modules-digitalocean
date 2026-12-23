@@ -1,3 +1,5 @@
+<img src="https://opsd.io/favicon.svg" width="16" height="18" alt=""> [OPSd](https://opsd.io/) / [DigitalOcean modules](../../README.md)
+
 # spaces
 
 Creates a DigitalOcean Spaces bucket without CDN.
@@ -13,5 +15,7 @@ handled separately.
 
 ## Project attachment
 
-- does not accept `project_id` directly
-- exposes `urn` for attachment through the `project` module `resource_urns` pattern
+- This module does not accept `project_id` directly.
+- To attach an existing resource, include its `urn` in `resource_urns` on
+  [project-resources](../project-resources/README.md) and pass the target `project_id`.
+  `project-resources` also requires `digitalocean_token` for its visibility check.

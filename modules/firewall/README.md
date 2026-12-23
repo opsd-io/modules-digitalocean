@@ -1,3 +1,5 @@
+<img src="https://opsd.io/favicon.svg" width="16" height="18" alt=""> [OPSd](https://opsd.io/) / [DigitalOcean modules](../../README.md)
+
 # firewall
 
 Creates a DigitalOcean cloud firewall and attaches it to Droplets and/or tags.

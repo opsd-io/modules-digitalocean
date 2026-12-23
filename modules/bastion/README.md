@@ -1,3 +1,5 @@
+<img src="https://opsd.io/favicon.svg" width="16" height="18" alt=""> [OPSd](https://opsd.io/) / [DigitalOcean modules](../../README.md)
+
 # bastion
 
 Creates an optional bastion droplet in an existing VPC with a stable Reserved
@@ -47,16 +49,18 @@ the cluster's original hostname. Keep the tunnel process running while using
 
 ### Database tunnel
 
-Forward a private database endpoint through the bastion. PostgreSQL and MySQL
-use different local ports here only to make simultaneous tunnels convenient:
+Use the `private_host` and `port` outputs of [managed-postgres](../managed-postgres/README.md)
+or [managed-mysql](../managed-mysql/README.md) for the remote endpoint.
+Replace the uppercase placeholders. Keep the SSH process running and
+run the database client in a second terminal. The local ports are examples.
 
 ```sh
 # PostgreSQL
-ssh -N -L 15432:PRIVATE_POSTGRES_HOST:5432 bastion@BASTION_IP
+ssh -N -L 15432:PRIVATE_POSTGRES_HOST:POSTGRES_PORT bastion@BASTION_IP
 psql "postgresql://DB_USER@127.0.0.1:15432/DB_NAME"
 
 # MySQL
-ssh -N -L 13306:PRIVATE_MYSQL_HOST:3306 bastion@BASTION_IP
+ssh -N -L 13306:PRIVATE_MYSQL_HOST:MYSQL_PORT bastion@BASTION_IP
 mysql --host=127.0.0.1 --port=13306 --user=DB_USER DB_NAME
 ```
 
@@ -79,13 +83,14 @@ With that entry, invoke the same tunnels using the alias:
 
 ```sh
 ssh -N -L 6443:CLUSTER_API_HOST:443 opsd-bastion
-ssh -N -L 15432:PRIVATE_POSTGRES_HOST:5432 opsd-bastion
+ssh -N -L 15432:PRIVATE_POSTGRES_HOST:POSTGRES_PORT opsd-bastion
 ```
 
 Multiple `LocalForward` entries can be placed in the host block when the
 operator routinely uses the same set of services. Use `ssh -N -f opsd-bastion`
-only when backgrounding is intentional; `ExitOnForwardFailure` makes a
-mistyped target fail immediately.
+only when backgrounding is intentional; `ExitOnForwardFailure` detects a failure
+to set up the forward. Test the destination separately with the database
+client or `kubectl`. A listening local port alone does not confirm connectivity.
 
 The SSH firewall must allow the operator's source CIDR, and the DOKS
 control-plane firewall must allow the bastion Reserved IP for the Kubernetes
