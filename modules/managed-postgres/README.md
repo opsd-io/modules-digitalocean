@@ -1,3 +1,5 @@
+<img src="https://opsd.io/favicon.svg" width="16" height="18" alt=""> [OPSd](https://opsd.io/) / [DigitalOcean modules](../../README.md)
+
 # managed-postgres
 
 PostgreSQL wrapper over `managed-database`.
@@ -33,8 +35,10 @@ PostgreSQL wrapper over `managed-database`.
 
 ## Project attachment
 
-- supports direct assignment during creation through optional `project_id`
-- also exposes `urn` for use with the `project` module `resource_urns` pattern
+- Set `project_id` to assign the cluster to a project during creation.
+- To attach an existing resource, include its `urn` in `resource_urns` on
+  [project-resources](../project-resources/README.md) and pass the target `project_id`.
+  `project-resources` also requires `digitalocean_token` for its visibility check.
 
 ## Example
 
